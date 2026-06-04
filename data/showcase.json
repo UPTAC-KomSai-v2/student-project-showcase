@@ -1,0 +1,70 @@
+{
+  "applicationsGames": [
+    {
+      "id": "cmsc127",
+      "course": "CMSC 127",
+      "title": "Database Systems",
+      "description": "Applications and systems focused on database design, CRUD operations, and information management.",
+      "projects": [
+        {
+          "title": "Library Management System",
+          "description": "A database-backed web application for managing books, borrowers, and circulation transactions.",
+          "mediaType": "image",
+          "media": "assets/applications-games/cmsc127/library-system.jpg",
+          "members": ["Student Name 1", "Student Name 2"],
+          "date": "2025-04-12",
+          "tags": ["Application", "Database", "CRUD", "Web App"],
+          "demo": "#",
+          "repository": "#"
+        }
+      ]
+    }
+  ],
+
+  "maps": [
+    {
+      "id": "fish134",
+      "course": "FISH 134",
+      "title": "Fisheries Mapping Outputs",
+      "description": "Student-made maps from FISH 134 course activities.",
+      "projects": [
+        {
+          "title": "Coastal Resource Map",
+          "description": "A student-made map showing selected coastal resources, observation points, and mapped features.",
+          "mediaType": "image",
+          "media": "assets/maps/fish134/coastal-resource-map.jpg",
+          "members": ["Student Name 1", "Student Name 2", "Student Name 3"],
+          "date": "2025-05-10",
+          "tags": ["Map", "Fisheries", "Coastal Resources"]
+        }
+      ]
+    },
+    {
+      "id": "cmsc154",
+      "course": "CMSC 154",
+      "title": "Computer Graphics Mapping Outputs",
+      "description": "Mapping and visualization outputs from CMSC 154.",
+      "projects": []
+    },
+    {
+      "id": "cmsc155",
+      "course": "CMSC 155",
+      "title": "Geographic Information Systems Outputs",
+      "description": "GIS and spatial visualization outputs from CMSC 155.",
+      "projects": []
+    }
+  ],
+
+  "scopusResearches": [
+    {
+      "title": "Research Title Here",
+      "authors": ["Author 1", "Author 2", "Author 3"],
+      "journal": "Journal Name",
+      "year": "2025",
+      "description": "Brief description of the research contribution, method, or area of study.",
+      "doi": "#",
+      "scopusLink": "#",
+      "tags": ["Scopus", "Research", "Computer Science"]
+    }
+  ]
+}
