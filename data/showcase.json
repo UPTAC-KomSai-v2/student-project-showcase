@@ -32,19 +32,37 @@
           "title": "Evacuation Sites in Tacloban City Map",
           "description": "description",
           "mediaType": "image",
-          "media": "assets\\fish134\\Asuar_Quiletorio (Final Project - 1000 dpi).png",
-          "members": ["Asuar, Alyssa Janmari ", "Quiletorio, Tiffany Grace"],
-          "date": "First Semester, AY 2024-2025",
+          "media": "assets\\fish134\\Asuar_Quiletorio.jpg",
+          "members": ["Alyssa Janmari Asuar", "Tiffany Grace Quiletorio"],
+          "date": "Second Semester, AY 2024-2025",
           "tags": ["Map", "Evacuation Sites", "Tacloban City", "QGIS"]
         },
         {
           "title": "Dengue Cases in Eastern Visayas, Philippines 2024",
           "description": "description",
           "mediaType": "image",
-          "media": "assets\\fish134\\Barayuga et al 1000 dpi_DENGUE.png",
-          "members": ["Barayuga, Josiah", "Bonife, Angelica", "Flores, Syrell"],
-          "date": "First Semester, AY 2024-2025",
+          "media": "assets\\fish134\\Barayuga et al.jpg",
+          "members": ["Josiah Barayuga", "Angelica Bonife", "Syrell Flores"],
+          "date": "Second Semester, AY 2024-2025",
           "tags": ["Map", "Dengue Cases", "Eastern Visayas", "QGIS"]
+        },
+        {
+          "title": "A Map of Healthcare Facilities around Tacloban City in 2025",
+          "description": "The map displays healthcare facilities around Tacloban City, Leyte as of 2025. Each point represents the specific location of each facility in the city. The map categorizes the facilities in three levels based on the type of service that they are able to provide to the community. For primary facilities, the different district health centers, outpatient clinics and the Tacloban City Health Office are included in this category. For the secondary facilities, it primarily consists of level 1 hospitals that provide initial care to patients along with diagnostic centers and specialty centers around the city. The Eastern Visayas Medical Center (EMVC) is categorized as a tertiary facility as it provides advanced patient care and diagnosis with specialists. The Tacloban boundary is highlighted by a line that defines the areas covered by the city.  The creation of this map utilized the formation of a new vector spatial data by digitizing an aerial photograph of Tacloban City. The data for the map were sourced from OpenStreetMap 2025. The list of the regulated health facilities by DOH were acquired from DOH-HFSRB. The points were then analyzed using a simple template for organizing GPS points. This map will provide an accurate information regarding the location of each healthcare facility in Tacloban City. Furthermore, it also provides information on the purpose of each clinic or hospital, allowing individuals to easily pinpoint the location of the services that they seek. Data Sources: Philippine StreetMaps, OpenStreetMaps 2025 & DOH-HFSRB Map Datum: WGS84",
+          "mediaType": "image",
+          "media": "assets\\fish134\\Canicon et al.jpg",
+          "members": ["Alixandra Ayra Contreras", "Gianine Canicon"],
+          "date": "Second Semester, AY 2024-2025",
+          "tags": ["Map", "Healthcare Facilities", "Tacloban City", "QGIS"]
+        },
+        {
+          "title": "Mental Healthcare Facilities In Cebu",
+          "description": "",
+          "mediaType": "image",
+          "media": "assets\\fish134\\Genito et al.jpg",
+          "members": ["Jahzara Manuelle Genito", "Lejan Mae Renomeron"],
+          "date": "Second Semester, AY 2024-2025",
+          "tags": ["Map", "Mental Healthcare Facilities", "Cebu", "QGIS"]
         }
       ]
     },
