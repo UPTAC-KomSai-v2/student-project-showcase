@@ -25,17 +25,26 @@
     {
       "id": "fish134",
       "course": "FISH 134",
-      "title": "Fisheries Mapping Outputs",
+      "title": "Geographic Information Systems and Remote Sensing for Fisheries",
       "description": "Student-made maps from FISH 134 course activities.",
       "projects": [
         {
-          "title": "Coastal Resource Map",
-          "description": "A student-made map showing selected coastal resources, observation points, and mapped features.",
+          "title": "Evacuation Sites in Tacloban City Map",
+          "description": "description",
           "mediaType": "image",
-          "media": "assets/maps/fish134/coastal-resource-map.jpg",
-          "members": ["Student Name 1", "Student Name 2", "Student Name 3"],
-          "date": "2025-05-10",
-          "tags": ["Map", "Fisheries", "Coastal Resources"]
+          "media": "assets\\fish134\\Asuar_Quiletorio (Final Project - 1000 dpi).png",
+          "members": ["Asuar, Alyssa Janmari ", "Quiletorio, Tiffany Grace"],
+          "date": "First Semester, AY 2024-2025",
+          "tags": ["Map", "Evacuation Sites", "Tacloban City", "QGIS"]
+        },
+        {
+          "title": "Dengue Cases in Eastern Visayas, Philippines 2024",
+          "description": "description",
+          "mediaType": "image",
+          "media": "assets\\fish134\\Barayuga et al 1000 dpi_DENGUE.png",
+          "members": ["Barayuga, Josiah", "Bonife, Angelica", "Flores, Syrell"],
+          "date": "First Semester, AY 2024-2025",
+          "tags": ["Map", "Dengue Cases", "Eastern Visayas", "QGIS"]
         }
       ]
     },
