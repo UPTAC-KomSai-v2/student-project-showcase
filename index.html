@@ -260,6 +260,43 @@
         font-size: 1.5rem;
       }
     }
+
+    .media-clickable {
+      cursor: zoom-in;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 999;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.92);
+      padding: 30px;
+    }
+
+    .modal.active {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal img {
+      max-width: 95vw;
+      max-height: 90vh;
+      object-fit: contain;
+      border-radius: 12px;
+    }
+
+    .modal-close {
+      position: fixed;
+      top: 18px;
+      right: 24px;
+      color: white;
+      font-size: 2rem;
+      background: transparent;
+      border: 0;
+      cursor: pointer;
+    }
   </style>
 </head>
 
@@ -348,6 +385,11 @@
       University of the Philippines Tacloban College
     </p>
   </footer>
+  
+  <div id="imageModal" class="modal">
+    <button id="modalClose" class="modal-close">&times;</button>
+    <img id="modalImage" src="" alt="Expanded preview" />
+  </div>
 
   <script src="js/app.js"></script>
 </body>
