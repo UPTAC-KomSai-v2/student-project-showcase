@@ -362,7 +362,14 @@ function renderMedia(item) {
     `;
   }
 
-  return `<img src="${escapeAttribute(item.media)}" alt="${escapeAttribute(item.title)}">`;
+  return `
+    <img
+      class="media-clickable"
+      src="${escapeAttribute(item.media)}"
+      alt="${escapeAttribute(item.title)}"
+      data-full="${escapeAttribute(item.media)}"
+    >
+  `;
 }
 
 function renderTags(tags) {
@@ -473,5 +480,42 @@ mapsSearchInput.addEventListener("input", event => {
 researchSearchInput.addEventListener("input", event => {
   renderResearches(data.scopusResearches || [], event.target.value);
 });
+
+document.addEventListener("click", event => {
+  const image = event.target.closest(".media-clickable");
+
+  if (!image) return;
+
+  const modal = document.getElementById("imageModal");
+  const modalImage = document.getElementById("modalImage");
+
+  modalImage.src = image.dataset.full;
+  modalImage.alt = image.alt;
+  modal.classList.add("active");
+});
+
+document.getElementById("modalClose").addEventListener("click", () => {
+  closeImageModal();
+});
+
+document.getElementById("imageModal").addEventListener("click", event => {
+  if (event.target.id === "imageModal") {
+    closeImageModal();
+  }
+});
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") {
+    closeImageModal();
+  }
+});
+
+function closeImageModal() {
+  const modal = document.getElementById("imageModal");
+  const modalImage = document.getElementById("modalImage");
+
+  modal.classList.remove("active");
+  modalImage.src = "";
+}
 
 loadData();
