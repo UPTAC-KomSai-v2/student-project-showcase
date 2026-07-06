@@ -20,6 +20,8 @@ let data = {
   scopusResearches: []
 };
 
+const renderedPages = new Set(["home"]);
+
 async function loadData() {
   try {
     const response = await fetch(DATA_URL);
@@ -58,9 +60,6 @@ function sortGroupedOutputsByDate(groups) {
 function renderAll() {
   renderStats();
   renderHomeResults("");
-  renderApps(data.applicationsGames || [], "");
-  renderMaps(data.maps || [], "");
-  renderResearches(data.scopusResearches || [], "");
 }
 
 function renderStats() {
@@ -355,19 +354,23 @@ function renderMedia(item) {
     const poster = item.poster ? `poster="${escapeAttribute(item.poster)}"` : "";
 
     return `
-      <video controls ${poster}>
+      <video controls preload="metadata" ${poster}>
         <source src="${escapeAttribute(item.media)}" type="video/mp4">
         Your browser does not support the video tag.
       </video>
     `;
   }
 
+  const thumbnail = item.thumbnail || item.media;
+
   return `
     <img
       class="media-clickable"
-      src="${escapeAttribute(item.media)}"
+      src="${escapeAttribute(thumbnail)}"
       alt="${escapeAttribute(item.title)}"
       data-full="${escapeAttribute(item.media)}"
+      loading="lazy"
+      decoding="async"
     >
   `;
 }
@@ -396,6 +399,26 @@ function switchPage(pageId) {
   navButtons.forEach(button => {
     button.classList.toggle("active", button.dataset.page === pageId);
   });
+
+  renderPageIfNeeded(pageId);
+}
+
+function renderPageIfNeeded(pageId) {
+  if (renderedPages.has(pageId)) return;
+
+  if (pageId === "apps") {
+    renderApps(data.applicationsGames || [], appsSearchInput.value);
+  }
+
+  if (pageId === "maps") {
+    renderMaps(data.maps || [], mapsSearchInput.value);
+  }
+
+  if (pageId === "researches") {
+    renderResearches(data.scopusResearches || [], researchSearchInput.value);
+  }
+
+  renderedPages.add(pageId);
 }
 
 function getDateValue(value) {
